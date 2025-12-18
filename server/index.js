@@ -19,14 +19,12 @@ app.use(express.json());
 // Route to get News
 app.get('/api/news', async (req, res) => {
   try {
-    // Just in case if user forgot to set the API key
-    if (process.env.NEWS_API_KEY == null || process.env.NEWS_API_KEY === 'your_news_api_key_here') {
-      throw new Error('NEWS_API_KEY is not set in environment variables');
-    }
+    
     // Fetching TechCrunch news as an example
     const response = await axios.get(
       `https://newsapi.org/v2/top-headlines?sources=techcrunch&apiKey=${process.env.NEWS_API_KEY}`
     );
+    
     res.json(response.data.articles);
   } catch (error) {
     console.error('Error fetching news:', error.message);

@@ -7,8 +7,8 @@ import './index.css';
 const config = {
   signInRedirectURL: "http://localhost:5173",
   signOutRedirectURL: "http://localhost:5173",
-  clientID: "YOUR_ASGARDEO_CLIENT_ID", // From Asgardeo Console
-  baseUrl: "https://api.asgardeo.io/t/YOUR_ORG_NAME", // e.g., https://api.asgardeo.io/t/myorg
+  clientID: "m1Fmw4seanvi9TgP_K7TJ7RyCE8a", // From Asgardeo Console
+  baseUrl: "https://api.asgardeo.io/t/bugslayer", // e.g., https://api.asgardeo.io/t/myorg
   scope: ["openid", "profile"]
 };
 
